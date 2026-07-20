@@ -1,6 +1,5 @@
 # Hi, I’m Nichibotsu
 
-> 一点一点，进入计算机科学的世界。  
 > Learning Computer Science, one step at a time.
 
 准大学生 · Future Computer Science Student  
@@ -12,7 +11,7 @@ Beginner developer · Lifelong learner
 - 🌱 正从编程基础开始探索
 - 💻 VS Code
 - 🍎 MacBook · Windows 11
-- 🔹 喜欢像素、游戏和有趣的数字世界
+- 🔹 喜欢二次元，偶尔打游戏，重度电脑依赖
 
 ## Learning
 
