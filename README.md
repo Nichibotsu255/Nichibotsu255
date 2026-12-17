@@ -1,46 +1,34 @@
-# Hi, I’m Nichibotsu
+# 你好，我是 Nichibotsu
 
-> Learning Computer Science, one step at a time.
+<sub>Hi, I'm Nichibotsu.</sub>
 
-准大学生 · Future Computer Science Student  
-Beginner developer · Lifelong learner
+## 教育背景 / Education
 
-## About Me
+**西交利物浦大学（XJTLU）**<br>
+<sub>Xi’an Jiaotong-Liverpool University (XJTLU)</sub>
 
-- 🎓 即将开始学习 Computer Science
-- 🌱 正从编程基础开始探索
-- 💻 VS Code
-- 🍎 MacBook · Windows 11
-- 🔹 喜欢二次元，偶尔打游戏，重度电脑依赖
+**人工智能与先进技术学院**<br>
+<sub>Academy of Artificial Intelligence and Advanced Technology</sub>
 
-## Learning
+**先进工业人工智能专业在读（蒙纳士大学国际项目）**<br>
+<sub>I'm enrolled in the International Programme of Advanced Industrial Artificial Intelligence - Monash.</sub>
 
-目前正在学习：
+## 关于我 / About Me
 
-- Programming
-- Computer Science
-- Git & GitHub
+喜欢折腾电脑，喜欢二次元，偶尔打游戏。<br>
+<sub>I enjoy tinkering with computers, watching anime and occasionally playing games.</sub>
 
-## Projects
+平时用 MacBook 和一台运行 Windows 11 的 ROG 笔记本，也会玩 Arduino。<br>
+<sub>I use a MacBook and a ROG laptop running Windows 11. I also tinker with Arduino.</sub>
+
+## 项目 / Projects
 
 ### [earthquake-monitor](https://github.com/Nichibotsu255/earthquake-monitor)
 
-一个纯前端的日本与中国地震实时监控页面。
+一个纯前端的中日实时地震监控页面，支持交互式地图和 P/S 波动画。<br>
+<sub>A browser-based earthquake monitor for China and Japan with real-time updates, an interactive map and P- and S-wave animations.</sub>
 
-- 日本实时地震推送
-- 中国地震数据定时刷新
-- 地图震点、自动跟随和 P/S 波动画
-- 最近 24 小时地震列表
+### 家庭实验室 / HomeLab
 
-这是我的第一个项目，也是我开始记录学习过程的地方。
-
-## Roadmap
-
-- [ ] Learn my first programming language
-- [ ] Build more small projects
-- [ ] Learn Git and GitHub
-- [ ] Keep creating
-
-<p align="center">
-  <sub>Loading slowly, but surely.</sub>
-</p>
+刚开始搭建自己的家庭实验室，域名已经注册，网站还在建设中。<br>
+<sub>I've just started building my homelab. I've registered a domain and am still working on the website.</sub>
