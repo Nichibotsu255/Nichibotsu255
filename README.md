@@ -2,6 +2,9 @@
 
 <sub>Hi, I'm Nichibotsu.</sub>
 
+也可以叫我 Fred。<br>
+<sub>You can also call me Fred.</sub>
+
 ## 教育背景 / Education
 
 **西交利物浦大学（XJTLU）**<br>
